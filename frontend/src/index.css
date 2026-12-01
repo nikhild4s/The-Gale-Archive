@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "EB Garamond", "Garamond", "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --color-obsidian: #0f0d0c;
+  --color-sepia: #2b241d;
+  --color-parchment: #f2eee3;
+  --color-ash: #9e9589;
+  --color-brass: #d4c5b0;
+}
+
+:root {
+  --bg-base: #0f0d0c;
+  --gradient-center: #2b241d;
+  --text-primary: #f2eee3;
+  --text-muted: #9e9589;
+  --accent: #d4c5b0;
+  --border-color: rgba(212, 197, 176, 0.15);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-serif);
+  overflow: hidden;
+}
+
+/* Aged Brass Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #4a3e2f, #d4c5b0, #4a3e2f);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4c5b0;
+}
+
+/* Editorial Clinical Markdown Output */
+.gale-markdown p {
+  margin-bottom: 1.25rem;
+}
+
+.gale-markdown h1,
+.gale-markdown h2,
+.gale-markdown h3,
+.gale-markdown h4 {
+  color: var(--accent);
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.gale-markdown h1,
+.gale-markdown h2 {
+  font-size: 1.65rem;
+}
+
+.gale-markdown h3,
+.gale-markdown h4 {
+  font-size: 1.4rem;
+}
+
+.gale-markdown ul,
+.gale-markdown ol {
+  margin-left: 1.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.gale-markdown ul {
+  list-style-type: square;
+}
+
+.gale-markdown ol {
+  list-style-type: decimal;
+}
+
+.gale-markdown li {
+  margin-bottom: 0.55rem;
+  padding-left: 0.35rem;
+}
+
+.gale-markdown strong {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.gale-markdown em {
+  color: #e4dacb;
+}
+
+/* Subtle medical disclaimer styling for the closing paragraph when multi-paragraph */
+.gale-markdown p:not(:first-child):last-child {
+  margin-top: 1.25rem;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: rgba(158, 149, 137, 0.72);
+}
+
+/* Clinical Grid Marginalia Tick Pattern */
+.marginalia-ticks-left {
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 19px,
+    rgba(212, 197, 176, 0.15) 20px
+  );
+  background-size: 8px 100%;
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+
+.marginalia-ticks-right {
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 19px,
+    rgba(212, 197, 176, 0.15) 20px
+  );
+  background-size: 8px 100%;
+  background-repeat: no-repeat;
+  background-position: left top;
+}

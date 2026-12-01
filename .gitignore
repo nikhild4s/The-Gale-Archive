@@ -1,16 +1,35 @@
-# Virtual Environment
+# Virtual Environments
 analyser/
+.venv/
+venv/
+env/
 
-# Keys and Secrets
+# Environment Variables & Secrets
 .env
+.env.*
+!.env.example
 
-# Compiled Python files
+# Python Cache & Bytecode
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
 # Logs
 logs/
 *.log
 
-# Build files
+# Python Packaging & Build Artifacts
 *.egg-info/
+.eggs/
+build/
+dist/
+
+# Frontend / Node.js Build Artifacts
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db

@@ -4,6 +4,7 @@ langchain_groq==0.3.8
 fastembed
 pypdf
 flask
+flask-cors
 python-dotenv
 faiss-cpu
 gunicorn==21.2.0
